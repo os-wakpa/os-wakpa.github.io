@@ -551,7 +551,6 @@
 <section class="level1" data-number="14" id="two-particle-systems">
 <h1 data-number="14"><span class="header-section-number">14</span>
 Two-particle systems</h1>
-<div class="video"><iframe src="https://durham.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=a19551ed-bea9-4a1f-b122-acd800a8023e&amp;showTitle=false"></iframe>Introducing  two-particle quantum mechanics and entanglement.</div>
 <p>We have so far only looked at the quantum mechanics of a single
 particle in one dimension. That certainly provided some interesting
 results and contrasts with classical mechanics. But the full glory of
@@ -562,224 +561,16 @@ system which is closest to what we have analysed so far is that of
 much more complicated than what we have seen so far, but the results we
 get out will challenge our intuition, as we touch on the important
 concept of <em>entanglement</em>.</p>
-<section class="level2" data-number="14.1" id="two-particle-wave-functions">
-<h2 data-number="14.1"><span class="header-section-number">14.1</span>
-Two-particle wave functions</h2>
-<div class="marginnote">A system of two (or three, or one hundred) particles only   has one wave function.</div>
-<p>If we have two particles in one dimension, our system is described by
-two positions (and classically, two momenta). So instead of having a
-wave function <span class="math inline">\(\psi(x)\)</span>, we will now
-need a wave function <span class="math inline">\(\psi(x_1,x_2)\)</span>,
-and a probability density <span class="math inline">\(P(x_1,x_2)=\big|\psi(x_1,x_2)\big|^2\)</span>. It
-is important to understand what this probability density describes. It
-gives us, for any pair of positions of the first and second particle,
-the probability density of finding the system in that particular
-situation (state). Whereas for a single particle we had <span class="math display">\[\text{probability to find particle in
-$a&lt;x&lt;b$} \quad =
-  \int_{a}^{b} P(x)\,{\rm d}x\,,\]</span> we now have a <span class="math display">\[\begin{aligned}
-    \text{probability to find particle 1 in $a&lt;x_1&lt;b$}\\
-    \text{and particle 2 in $c&lt;x_2&lt;d$}
-  \end{aligned}
-  \quad = \int_{a}^{b} \int_{c}^{d} P(x_1, x_2) \, {\rm d}x_1 {\rm
-d}x_2\,.\]</span> Note that this is probabilitity density is constructed
-from <em>one</em> function of <em>two</em> variables. You may have
-thought that a system of two particles requires two wave functions, one
-for the first and one for the second particle. But that is not how
-things work. You have <em>one</em> wave function, which maps any point
-in the space of classical configurations (with points labelled by <span class="math inline">\((x_1,x_2)\)</span>) to a single complex
-number.</p>
-<p>If you are only interested in the probability density of one of the
-particles, we need to integrate the density over the position of the
-other. So we can write <span class="math display">\[P(x_1) = \int P(x_1,
-x_2) {\rm d}x_2\,,\]</span> and similar for <span class="math inline">\(P(x_2)\)</span>. Intuitively this should make
-sense: if you do not care about where particle 2 is located, you need to
-‘collect’ all situations which lead to particle 1 being at position
-<span class="math inline">\(x_1\)</span>.</p>
-<p>By analogy with the one-particle situation, you will not be surprised
-to learn that if you measure <em>both</em> the positions of particle 1
-and particle 2 to be <span class="math inline">\(\tilde{x}_1\)</span>
-and <span class="math inline">\(\tilde{x}_2\)</span>, the wave function
-collapses to the product of position eigenstates of the two particles,
-<span class="math display">\[\psi_{\text{before}}(x_1,x_2)  \rightarrow
-  \psi_{\text{after}}(x_1,x_2) \propto  \delta(x_1-\tilde{x}_1)
-\delta(x_2-\tilde{x}_2)\]</span> What happens if you decide to only
-measure the position of, say, particle 1, but not measure particle 2?
-Well, in that case the wave function collapses according to <span class="math display">\[\begin{aligned}
-  \psi_{\text{before}}(x_1,x_2)  \rightarrow
-  \psi_{\text{after}}(x_1,x_2) &amp; \propto  \delta(x_1-\tilde{x}_1)
-  \psi_{\text{before}}(x_1,x_2)\\[1ex]
-  &amp; = \delta(x_1-\tilde{x}_1) \psi_{\text{before}}(\tilde{x}_1,x_2)
-\,.
-  \end{aligned}\]</span> That is to say, the wave function now is a
-‘slice’ of the original wave function, taken at the position where we
-found particle 1.</p>
-</section>
-<section class="level2" data-number="14.2" id="hamiltonian-eigenfunctions-in-a-box">
-<h2 data-number="14.2"><span class="header-section-number">14.2</span>
-Hamiltonian eigenfunctions in a box</h2>
-<div class="marginnote">The eigenfunctions of a the Hamiltonian of two free   particles are simply products of single-particle eigenfunctions;   these are separable.</div>
-<p>To keep things concrete, let us now assume that our two particles are
-put in a box of size <span class="math inline">\(L\)</span>, so that the
-positions <span class="math inline">\(x_1\)</span> and <span class="math inline">\(x_2\)</span> satisfy <span class="math inline">\(0&lt;x_1&lt;L\)</span> and <span class="math inline">\(0&lt;x_2&lt;L\)</span>. We will also assume that
-the potential vanishes. The Hamiltonain for two free, or
-non-interacting, particles is simply the sum of two single-particle
-Hamiltonians. If they have equal masses, then we have <span class="math display">\[\label{e:twoH}
-  \hat{H} = \frac{1}{2m}\hat{p_1}^2 +\frac{1}{2m}\hat{p_2}^2
-  = -\frac{\hbar^2}{2m} \frac{\partial}{\partial x_1^2}
-  - \frac{\hbar^2}{2m} \frac{\partial}{\partial x_2^2} \,.\]</span> It
-is therefore easy to find eigenfunctions: they are simply products of
-single-particle eigenfunctions. So <span class="math display">\[\label{e:twobasis}
-  \phi(x_1, x_2) = \frac{2}{L} \sin\left(\frac{n \pi x_1}{L}\right)
-  \sin\left(\frac{m\pi x_2}{L}\right)\]</span> is a unit-normalised
-eigenfunction of <span class="math inline">\(\eqref{e:twoH}\)</span> for
-any two integers <span class="math inline">\(m\)</span> and <span class="math inline">\(n\)</span>. The time-dependence can be found
-easily by using our knowledge of stationary states. We simply need to
-find the eigenvalue of this wave function, and then the time-dependence
-is a simple factor <span class="math inline">\(\exp(-iEt/\hbar)\)</span>. The Hamiltonian acting
-on the wave function above gives <span class="math display">\[\hat{H}
-\phi(x_1,x_2) = \frac{\hbar^2}{2m}\frac{\pi^2}{L^2} \left(
-  n^2 + m^2 \right) \phi(x_1, x_2)\,.\]</span> and the energy eigenvalue
-is simply the sum of the eigenvalues of the individual particle wave
-functions.</p>
-<p>A wave function of the type <span class="math inline">\(\eqref{e:twobasis}\)</span> is called ‘separable’,
-as it separates into a product of an <span class="math inline">\(x_1\)</span>-dependent function and an <span class="math inline">\(x_2\)</span>-dependent function.</p>
-</section>
-<section class="level2" data-number="14.3" id="non-separable-wave-functions-entanglement">
-<h2 data-number="14.3"><span class="header-section-number">14.3</span>
-Non-separable wave functions: entanglement</h2>
-<div class="marginnote">Non-separable wave functions describe entangled particles,   for which measurement of the position of one particle influences the   subsequent measurement of the position of the other.</div>
-<p>Interesting things happen when we add two basis functions <span class="math inline">\(\eqref{e:twobasis}\)</span> together (remember,
-Schrödinger’s equation is linear, so we can do that). An example is
-<span class="math display">\[\label{e:example2}
-  \psi(x_1, x_2) = \sqrt{\frac{18}{5}}\frac{1}{L}\left[
-\sin\left(\frac{\pi x_1}{L}\right)
-  \sin\left(\frac{3\pi x_2}{L}\right)
-  + \frac{1}{3}\sin\left(\frac{3\pi x_1}{L}\right)
-  \sin\left(\frac{2\pi x_2}{L}\right)\right]\,.\]</span> This is no
-longer a separable wave function; you cannot write it as the product of
-one function of only <span class="math inline">\(x_1\)</span> and
-another one of only <span class="math inline">\(x_2\)</span>. The
-probability density is plotted in the figure below.</p>
-<figure>
-<img alt="A separable wave-function on the left, versus a non-separable wave function on the right, for the two-particle system. Lighter colours indicate larger probability density P(x_1,x_2). The horizontal axis corresponds to x_1, the vertical to x_2." src="figures/sep-nonsep-combined.svg" style="width:5cm"/>
-<figcaption aria-hidden="true">A separable wave-function on the left,
-versus a non-separable wave function on the right, for the two-particle
-system. Lighter colours indicate larger probability density <span class="math inline">\(P(x_1,x_2)\)</span>. The horizontal axis
-corresponds to <span class="math inline">\(x_1\)</span>, the vertical to
-<span class="math inline">\(x_2\)</span>.</figcaption>
-</figure>
-<p>The probability density of the position of particle 1 is obtained as
-above by integrating over <span class="math inline">\(x_2\)</span>. This
-computation gives <span class="math display">\[\label{e:P1before}
-  P_{\text{before $x_2$ measurement}}(x_1) = \int_{0}^{L} \big|\psi(x_1,
-x_2)\big|^2\, {\rm d}x_2\,.\]</span> However, if you <em>first</em>
-measure the position of particle <span class="math inline">\(x_2\)</span> to be <span class="math inline">\(\tilde{x}_2\)</span>, the wave function collapses
-to <span class="math inline">\(\psi(x_1,
-\tilde{x}_2)\)</span>. In this case the probability density is <span class="math display">\[\label{e:P1after}
-  P_{\text{after $x_2$ measurement}}(x_1) \propto \big|\psi(x_1,
-\tilde{x}_2)\big|^2\,.\]</span> The probability density <span class="math inline">\(\eqref{e:P1before}\)</span> integrates, for every
-value of <span class="math inline">\(x_1\)</span> the density along a
-vertical line in the plot. The density <span class="math inline">\(\eqref{e:P1after}\)</span>, on the other hand,
-simply takes a horizontal slice through the plot. These clearly do not
-have to agree. To make this concrete, the density for our example state
-<span class="math inline">\(\eqref{e:example2}\)</span> before the
-measurement is <span class="math display">\[P_{\text{before $x_2$
-measurement}}(x_1) = \frac{2}{5L} \sin(\pi x_1)^2 \Big[
-    6 + 2\cos(2\pi x_1) + \cos(4\pi x_1)
-    \Big]\,,\]</span> On the other hand, if we measure, for example, the
-position of particle 2 to be <span class="math inline">\(x_2=L/3\)</span>, then the density for the other
-particle after that measurement will be <span class="math display">\[P_{\text{after $x_2=L/3$ measurement}}(x_1) =
-\frac{2}{L}
-  \sin(3 \pi x_1)^2\,.\]</span> This clearly is not the same.</p>
-<figure>
-<img alt="Probability density P(x_1) before (solid curve) and after (dashed curve) the measurement of x_2=L/3, for the example wave function used in this section (L=1 for convenience)." src="figures/P_before_after.svg" style="width:5cm"/>
-<figcaption aria-hidden="true">Probability density <span class="math inline">\(P(x_1)\)</span> before (solid curve) and after
-(dashed curve) the measurement of <span class="math inline">\(x_2=L/3\)</span>, for the example wave function
-used in this section (<span class="math inline">\(L=1\)</span> for
-convenience).</figcaption>
-</figure>
-<p>We thus see that the measurement of one particule <em>influences</em>
-the subsequent measurement of the other particle. Quantum states with
-that property are called <em>entangled</em> states. Non-separable wave
-functions thus describe entangled particles.</p>
-<p>Now that you have seen how one-particle wave functions can be used to
-build two-particle wave functions, you can of course apply knowledge
-from previous chapters to construct more interesting two-particle
-states. One useful example is the combination of Gaussian wave
-functions. A Gaussian for two particles is given by <span class="math display">\[\psi(x_1,x_2) = \frac{1}{\sqrt{2\pi\Delta^2}}
-\exp\left[
-    - \frac{x_1^2 + x_2^2}{4\Delta^2}\right]\,.\]</span> This is clearly
-a separable state. It can be considered an initial wave function, and
-its time evolution then follows by using the results computed in the
-previous chapter. More complicated wave functions can be obtained by
-linear superposition. A separable and a non-separable example are given
-in the figure below.</p>
-<figure>
-<img alt="A separable and a non-separable two-particle wave function, built by multiplying and adding single-particle Gaussian wave functions." src="figures/cats.svg" style="width:7cm"/>
-<figcaption aria-hidden="true">A separable and a non-separable
-two-particle wave function, built by multiplying and adding
-single-particle Gaussian wave functions.</figcaption>
-</figure>
-<p>More complicated things happen when we consider interacting
-particles, that is, systems for which <span class="math inline">\(V(x_1,x_2)\not = 0\)</span>. Needless to say,
-solving the Schrödinger equation for such systems is even more
-complicated than for a single particle with a non-zero potential, and
-this almost always requires numerical techniques. This goes beyond the
-scope of the current module. We may touch on these briefly in a problem
-session later.</p>
-<p>For further reading on the topic in this chapter, see <span class="citation" data-cites="Maestri_2000">Jon J. V. Maestri, Rubin H. Landau, and Manuel J. Páez.
-Two-particle schrödinger equation animations of wave packet–wave packet scattering.
-<em>American Journal of Physics</em>, 68(12):1113–1119, 2000.
-URL: <a href="http://dx.doi.org/10.1119/1.1286310">http://dx.doi.org/10.1119/1.1286310</a>, <a href="https://doi.org/10.1119/1.1286310">doi:10.1119/1.1286310</a>.,
-and also see Schroeder’s book.</span></p>
-</section>
-<section class="level2" data-number="14.4" id="problems">
-<h2 data-number="14.4"><span class="header-section-number">14.4</span>
-<strong>Problems</strong></h2>
-<ol>
-<li><p>Verify the normalisation constant for the example wave function
-used in the notes, <span class="math display">\[\psi(x_1, x_2) =
-\sqrt{\frac{18}{5}}\frac{1}{L}\left[ \sin\left(\frac{\pi x_1}{L}\right)
-        \sin\left(\frac{3\pi x_2}{L}\right)
-        + \frac{1}{3}\sin\left(\frac{3\pi x_1}{L}\right)
-        \sin\left(\frac{2\pi x_2}{L}\right)\right]\,.\]</span></p>
+	
 <div class="answer">
-<p><strong>Solution <span class="triangle">▶</span></strong> <em>To avoid having to do integrals,
-write this function in terms of single-particle wave functions, <span class="math display">\[\psi(x_1,x_2) = \sqrt{\frac{18}{5}}
-\frac{1}{2}\left[
-          \psi_1(x_1) \psi_3(x_2) + \frac{1}{3}\psi_3(x_1)\psi_2(x_2)
-        \right]\,.\]</span> We can now use orthonormality of the <span class="math inline">\(\psi_n(y)\)</span> to compute the norm of the wave
-function, <span class="math display">\[\begin{gathered}
-        \langle \psi, \psi\rangle =
-        \frac{18}{5}\frac{1}{4}
-        \int_{0}^{L} {\rm d}x_1 \int_{0}^{L} {\rm d}x_2\,
-        \left( \psi_1^2(x_1) \psi_3^2(x_2)
-        + \frac{1}{9} \psi_3^2(x_1) \psi_2^2(x_2) \right)\\[1ex]
-        = \frac{9}{10}
-        \left( 1 + \frac{1}{9} \right) = 1\,,
-      
-\end{gathered}\]</span> where the cross-terms drop out because of
-orthonormality of the single-particle wave functions. The wave function
-is thus correctly normalised.</em></p>
+<p><strong>Solution <span class="triangle">▶</span></strong>
+<p>This is a test</p>
 </div></li>
 <li><p>How does the wave function in the previous problem evolve in
 time?</p>
 <div class="answer">
-<p><strong>Solution <span class="triangle">▶</span></strong> <em>The two terms in the wave function
-are each eigenfunctions of the Hamiltonian, so we know their time
-evolution is simply multiplication with <span class="math inline">\(\exp( -i E t/\hbar )\)</span> with <span class="math inline">\(E\)</span> the energy eigenvalue for each term. So
-we get <span class="math display">\[\begin{gathered}
-      \psi(x_1, x_2,t t) = \sqrt{\frac{18}{5}}\frac{1}{L}
-      \Big[ e^{-i E_{1,3}t/\hbar}\sin\left(\frac{\pi x_1}{L}\right)
-        \sin\left(\frac{3\pi x_2}{L}\right)\\[1ex]
-        + \frac{1}{3}e^{-i E_{1,3}t/\hbar} \sin\left(\frac{3\pi
-x_1}{L}\right)
-        \sin\left(\frac{2\pi x_2}{L}\right)\Big]\,.
-      
-\end{gathered}\]</span> with the energy eigenvalues <span class="math display">\[E_{1,3} = \frac{\hbar^2\pi^2}{2mL^2}
-(1+3^2)\,,\quad
-        E_{3,2} = \frac{\hbar^2\pi^2}{2mL^2}
-(3^2+2^2)\,.\]</span></em></p>
+<p><strong>Solution <span class="triangle">▶</span></strong>
+	
 </div></li>
 </ol>
 </section>
